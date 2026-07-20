@@ -1,0 +1,4 @@
+--- PORTFOLIO SUMMARY ---
+AAPL: 5 shares x $180 = $900
+AMZN: 8 shares x $175 = $1400
+Total Investment Value: $2300
